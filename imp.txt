@@ -1,0 +1,10 @@
+Basic steps to create mcp-servers:
+1. Install uv 
+2. Create folder name : "name"
+3. Open in vs code 
+4. run $uv init .
+5. $uv add fast mcp
+6. Create basic server
+7. test the server : $uv run fastmcp dev inspector main.py
+8. run the mcp server : $uv run fastmcp run main.py
+9. add it tp claude desktop : $uv run fastmcp install claude-desktop main.py

@@ -1,0 +1,6 @@
+__pycache__
+.venv
+uv.lock
+pyproject.toml
+expenses.db
+.python-version
